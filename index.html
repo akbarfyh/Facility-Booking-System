@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameOn · BINUS Sports Facility Booking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<!-- ================= LOGIN ================= -->
+<div id="loginView" class="login hidden">
+  <section class="login-hero">
+    <div class="court-lines"></div>
+    <div class="hero-inner">
+      <div class="brand big"><span class="logo">🏀</span><span>GAME<b>ON</b></span></div>
+      <h1>Book your court.<br><span class="hl">Play your game.</span></h1>
+      <p>BINUS @Malang Sports &amp; Multipurpose Hall. Check what's free, grab a slot and get on the court in 3 taps.</p>
+      <div class="sport-chips">
+        <span style="--c:#ff7a1a">🏀 Basketball</span>
+        <span style="--c:#22c55e">⚽ Futsal</span>
+        <span style="--c:#3b82f6">🏐 Volleyball</span>
+        <span style="--c:#a855f7">🏸 Badminton</span>
+      </div>
+      <div class="hero-stats">
+        <div><b>06–19</b><span>Open every day</span></div>
+        <div><b>1 hr</b><span>Per slot</span></div>
+        <div><b>4</b><span>Courts</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="login-side">
+    <form id="loginForm" class="login-card" autocomplete="off">
+      <h2>Welcome back 👋</h2>
+      <p class="muted">Log in with your BINUS ID to start booking.</p>
+      <label for="lgId">User ID</label>
+      <div class="input-ico"><span>👤</span><input id="lgId" placeholder="NIM / Lecturer / Staff ID"></div>
+      <label for="lgPw">Password</label>
+      <div class="input-ico"><span>🔒</span><input id="lgPw" type="password" placeholder="Your password"></div>
+      <div id="lgMsg" class="form-msg"></div>
+      <button class="btn lime block big">Let's play →</button>
+
+      <div class="demo">
+        <div class="demo-title">Quick demo login</div>
+        <div class="demo-grid">
+          <button type="button" data-fill="2702001001|student123"><span>🎓</span>Student</button>
+          <button type="button" data-fill="D1234|lecturer123"><span>📚</span>Lecturer</button>
+          <button type="button" data-fill="S5678|staff123"><span>💼</span>Staff</button>
+          <button type="button" data-fill="ADM01|admin123"><span>🛠️</span>Admin</button>
+          <button type="button" data-fill="MGR01|manager123"><span>📊</span>Manager</button>
+        </div>
+      </div>
+      <div class="login-sync"><span data-sync class="sync-pill"></span></div>
+    </form>
+  </section>
+</div>
+
+<!-- ================= APP ================= -->
+<div id="appView" class="hidden">
+  <header class="topbar">
+    <div class="brand"><span class="logo">🏀</span><span>GAME<b>ON</b></span></div>
+    <nav id="nav" class="nav"></nav>
+    <span data-sync class="sync-pill hide-sm"></span>
+    <div class="user-chip">
+      <div class="avatar" id="avatar"></div>
+      <div class="who"><b id="whoName"></b><span id="whoRole"></span></div>
+      <button class="btn ghost-dark sm" data-act="logout" title="Log out">Log out</button>
+    </div>
+  </header>
+  <main class="wrap" id="main"></main>
+  <footer class="wrap foot no-print">
+    <span id="clock"></span> · <span data-sync class="sync-pill"></span> <a href="#" id="resetLink" data-act="resetDemo">Reset demo data</a>
+  </footer>
+  <nav id="bottomNav" class="bottom-nav"></nav>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-box" id="modalBox"></div></div>
+<div id="toasts"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
